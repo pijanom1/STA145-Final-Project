@@ -11,7 +11,7 @@ The dataset contains 50 observations and 25 variables. Each observation represen
 Energy consumption data were collected from the U.S. Energy Information Administration (EIA). Energy consumption is measured in trillion British thermal units (BTU) for each U.S. state in 2024. 
 Source: https://www.eia.gov/states/overview
 
-Air quality data were collected from the HDPulse Data Portal provided by the National Institute on Minority Health and Health Disparities (NIMHD).
+Air quality data were collected from the HDPulse Data Portal provided by the National Institute on Minority Health and Health Disparities (NIMHD). Air quality is measured by the concentration of fine particulate matter (PM2.5) in micrograms per cubic meter for each U.S. state in 2020. Higher values indicate greater air pollution and poorer air quality. 
 
 Source: https://hdpulse.nimhd.nih.gov/data-portal/physical/table?demo=234&demo_options=air_pollution_1&physicaltopic=002&physicaltopic_options=physical_2&race=00&race_options=race_1_all&sex=0&sex_options=sexboth_1&statefips=00&statefips_options=area_states
 

@@ -8,6 +8,14 @@ Data and Operationalization
 
 The dataset contains 50 observations and 25 variables. Each observation represents one U.S. state. The independent variable is energy consumption (energy), and the dependent variable is air quality (air_quality). Both variables are quantitative.
 
+Energy consumption data were collected from the U.S. Energy Information Administration (EIA).
+
+Source: https://www.eia.gov/states/overview
+
+Air quality data were collected from the HDPulse Data Portal provided by the National Institute on Minority Health and Health Disparities (NIMHD).
+
+Source: https://hdpulse.nimhd.nih.gov/data-portal/physical/table?demo=234&demo_options=air_pollution_1&physicaltopic=002&physicaltopic_options=physical_2&race=00&race_options=race_1_all&sex=0&sex_options=sexboth_1&statefips=00&statefips_options=area_states
+
 Data Cleaning
 
 The dataset was imported into RStudio using the readr package. The dataset contained five missing values, all of which were in the wind turbines variable. Energy consumption and air quality had no missing values. Therefore, all 50 states were included in the analysis.

@@ -8,8 +8,7 @@ Data and Operationalization
 
 The dataset contains 50 observations and 25 variables. Each observation represents one U.S. state. The independent variable is energy consumption (energy), and the dependent variable is air quality (air_quality). Both variables are quantitative.
 
-Energy consumption data were collected from the U.S. Energy Information Administration (EIA).
-
+Energy consumption data were collected from the U.S. Energy Information Administration (EIA). Energy consumption is measured in trillion British thermal units (BTU) for each U.S. state in 2024. 
 Source: https://www.eia.gov/states/overview
 
 Air quality data were collected from the HDPulse Data Portal provided by the National Institute on Minority Health and Health Disparities (NIMHD).

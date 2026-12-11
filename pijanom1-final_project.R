@@ -4,7 +4,6 @@ dim(data)
 names(data)
 summary(data) 
 # check for missing values 
-colSums(is.na(data)) 
 # Energy and air quality have no missing values.
 # All 50 states will be used in the analysis. 
 # Descriptive statistics for energy consumption
